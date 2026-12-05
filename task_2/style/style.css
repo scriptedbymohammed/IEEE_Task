@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  width: 90%;
+  max-width: 1000px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card {
+  flex: 1;
+  padding: 40px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.sedans {
+  background-color: #e68a27;
+}
+
+.suvs {
+  background-color: #00666f;
+}
+
+.luxury {
+  background-color: #003331;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.icon img {
+  width: 28px;
+}
+
+h2 {
+  font-size: 40px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  flex-grow: 1;
+}
+
+button {
+  padding: 12px 32px;
+  font-size: 16px;
+  border: 2px solid #f2f2f2;
+  border-radius: 50px;
+  background-color: #f2f2f2;
+  cursor: pointer;
+}
+
+.sedans button {
+  color: #e68a27;
+}
+
+.suvs button {
+  color: #00666f;
+}
+
+.luxury button {
+  color: #003331;
+}
+
+button:hover {
+  background-color: transparent;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}
